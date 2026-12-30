@@ -2,16 +2,6 @@
 
 # BOOBY
 
-**$BOOBY on Solana.** The only contract this project recognizes:
-
-```
-EGUK7FTyyPHnJfHNrCMSN3e3JiFrjf2YMhozturRpump
-```
-
-Any other address with this name is not ours. It is a memecoin, so only put in what you are fine losing. The toy and the code are free and do not need the token.
-
----
-
 **A single picture with real soft body physics.** Tap it, drag it, shake your phone.
 
 Two damped springs, one WebGL mesh and no dependencies. It breathes, it has a heartbeat, and it swings slower when you make it bigger, because that is how mass works.
