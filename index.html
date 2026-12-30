@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>BOOBY</title>
+<meta name="description" content="One photo, two springs, zero libraries.">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg"></canvas>
+<canvas id="body" aria-label="Tap or drag the chest, tap anywhere else to hop"></canvas>
+<canvas id="fx"></canvas>
+
+<header>
+  <img src="assets/logo.png" alt="BOOBY" width="72" height="72">
+  <dl>
+    <div><dd id="boinks">0</dd><dt>boinks</dt></div>
+    <div><dd id="jiggles">0</dd><dt>jiggles</dt></div>
+    <div><dd id="hz">1.55</dd><dt>Hz</dt></div>
+    <div><dd id="bpm">68</dd><dt>bpm</dt></div>
+  </dl>
+</header>
+
+<p id="hint">tap, drag, or shake your phone</p>
+
+<section aria-label="Controls">
+  <div class="chips" id="looks" role="group" aria-label="Look"></div>
+  <div class="chips" id="scenes" role="group" aria-label="Scene"></div>
+  <div class="sliders">
+    <label>size <input id="size" type="range" min="0.75" max="1.45" step="0.01" value="1"></label>
+    <label>bounce <input id="bounce" type="range" min="0.5" max="1.7" step="0.01" value="1"></label>
+    <label>wobble <input id="wobble" type="range" min="0.4" max="2.2" step="0.01" value="1"></label>
+  </div>
+  <div class="chips"><button id="hop">Hop</button><button id="sound" aria-pressed="false">Sound</button></div>
+</section>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

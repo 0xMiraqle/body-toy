@@ -1,0 +1,12 @@
+{
+  "name": "booby",
+  "version": "1.0.0",
+  "description": "One photo, two springs, zero libraries. Soft body physics in WebGL.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node --test"
+  }
+}
