@@ -6,7 +6,7 @@ const $ = (id) => document.getElementById(id);
 const stage = $('body');
 const physics = new Physics({ breathe: !matchMedia('(prefers-reduced-motion: reduce)').matches });
 const toy = { physics, look: LOOKS[0], boinks: 0, paused: false, tick, LOOKS, SCENES };
-window.booby = toy; // poke it from the console: booby.physics.hop(900)
+window.toy = toy; // poke it from the console: toy.physics.hop(900)
 
 try {
   toy.renderer = new Renderer({ background: $('bg'), body: stage, overlay: $('fx') });

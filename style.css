@@ -4,7 +4,7 @@ canvas { position: fixed; inset: 0; width: 100%; height: 100%; }
 #body { touch-action: none; cursor: grab; }
 #fx { pointer-events: none; }
 header { position: fixed; top: 14px; left: 14px; right: 14px; display: flex; justify-content: space-between; align-items: start; pointer-events: none; }
-header img { border-radius: 50%; }
+header b { font-size: 20px; font-weight: 800; }
 dl { display: flex; gap: 6px; margin: 0; }
 dl div, section, #hint { background: rgba(14, 4, 40, .72); border: 1px solid rgba(255, 255, 255, .14); }
 dl div { padding: 7px 11px; border-radius: 14px; text-align: center; }

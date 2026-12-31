@@ -84,10 +84,9 @@ export class Renderer {
   }
 
   async load() {
-    const [body, mask, charm] = await Promise.all([loadImage(RIG.image), loadImage(RIG.mask), loadImage('assets/logo.png')]);
+    const [body, mask] = await Promise.all([loadImage(RIG.image), loadImage(RIG.mask)]);
     this.texture(body, 0);
     this.texture(mask, 1);
-    this.charm = charm;
     this.ready = true;
   }
 
@@ -156,7 +155,7 @@ export class Renderer {
       c.drawImage(im, (w - im.width * k) / 2, (h - im.height * k) / 2, im.width * k, im.height * k);
       return;
     }
-    // The grid from the logo: a magenta glow over purple wireframe hills.
+    // A magenta glow over purple wireframe hills.
     c.fillStyle = '#09021F'; c.fillRect(0, 0, w, h);
     const g = c.createRadialGradient(w / 2, h * 0.42, 0, w / 2, h * 0.42, Math.max(w, h) * 0.6);
     g.addColorStop(0, '#A3179B'); g.addColorStop(0.35, '#4C0D73'); g.addColorStop(1, 'rgba(9,2,31,0)');
@@ -228,9 +227,7 @@ export class Renderer {
     c.beginPath(); c.moveTo(ax, ay); c.lineTo(x - Math.sin(a) * r, y - Math.cos(a) * r); c.stroke();
     c.fillStyle = '#FFB627'; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill();
     c.shadowColor = 'transparent';
-    c.beginPath(); c.arc(x, y, r * 0.86, 0, 7); c.clip();
-    // The logo has a dark margin, so zoom past it.
-    const d = r * 2.1; c.drawImage(this.charm, x - d / 2, y - d / 2, d, d);
+    c.lineWidth = 2 * k; c.beginPath(); c.arc(x, y, r * 0.78, 0, 7); c.stroke();
     c.restore();
   }
 }

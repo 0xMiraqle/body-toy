@@ -1,6 +1,6 @@
 // pattern: 0 solid, 1 stripes, 2 polka, 3 checker, 4 ombre
 export const LOOKS = [
-  { name: 'Booby', color: '#1D4ED8', second: '#0B1538', trim: '#FFB627', pattern: 0, shine: 0.45 },
+  { name: 'Royal', color: '#1D4ED8', second: '#0B1538', trim: '#FFB627', pattern: 0, shine: 0.45 },
   { name: 'Sunset', color: '#FF2FA0', second: '#FF7A1A', trim: '#FFD166', pattern: 4, shine: 0.35 },
   { name: 'Cherry', color: '#D7263D', second: '#FFF5F5', trim: '#FFF5F5', pattern: 2, shine: 0.25 },
   { name: 'Racing', color: '#141414', second: '#EEEEEE', trim: '#E10600', pattern: 3, shine: 0.2 },

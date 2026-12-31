@@ -1,20 +1,16 @@
-<p align="center"><img src="assets/banner.png" alt="BOOBY: one photo, two springs, zero libraries" width="100%"></p>
-
-# BOOBY
+# Body Toy
 
 **A single picture with real soft body physics.** Tap it, drag it, shake your phone.
 
 Two damped springs, one WebGL mesh and no dependencies. It breathes, it has a heartbeat, and it swings slower when you make it bigger, because that is how mass works.
-
-<p align="center"><img src="assets/demo.webp" alt="Poking, hopping, resizing and changing looks" width="640"></p>
 
 **Full version, free, 18+:** [miraqle.dev/body-toy](https://miraqle.dev/body-toy/) has the complete wardrobe: 15 looks, 14 prints, 13 scenes, particles, dance mode and snapshots. This repo is the engine behind it, with four looks and three scenes.
 
 ## Run it
 
 ```bash
-git clone https://github.com/0xMiraqle/booby
-cd booby
+git clone https://github.com/0xMiraqle/body-toy
+cd body-toy
 python3 -m http.server 8080
 ```
 
@@ -28,7 +24,7 @@ Open http://localhost:8080. There is no build step and nothing to install. It ne
 | drag and let go | a stretch and a snap back |
 | tap anywhere else | a hop |
 | shake your phone | exactly what you think (needs https) |
-| `booby.physics.hop(1500)` in the console | too much |
+| `toy.physics.hop(1500)` in the console | too much |
 
 ## What is inside
 
